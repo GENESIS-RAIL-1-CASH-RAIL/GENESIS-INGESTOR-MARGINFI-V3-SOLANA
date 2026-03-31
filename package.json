@@ -1,0 +1,1 @@
+{"name":"genesis-ingestor-marginfi-v3-solana","version":"2.0.0-sf","private":true,"description":"Genesis MARGINFI_V3_SOLANA Ingestor (SF-Grade v2.0.0-sf) — DEX","main":"src/bootstrap.ts","scripts":{"start":"ts-node src/bootstrap.ts"},"dependencies":{"@types/express":"^5.0.6","express":"^4.22.1","node-fetch":"^2.6.9"},"devDependencies":{"ts-node":"^10.9.2","typescript":"^5.4.5"}}
